@@ -1,3 +1,4 @@
+@charset "UTF-8";
 * {
   margin: 0;
   padding: 0;
@@ -134,6 +135,73 @@
   font-weight: 400;
   line-height: 2rem;
   width: 75%;
+}
+
+/*-------------------------------------*/
+/*Project*/
+.project-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 50px;
+  padding: 10px 120px;
+  margin-top: 98px;
+}
+
+.project-item {
+  display: flex;
+  padding: 10px;
+  align-items: center;
+  gap: 50px;
+}
+
+.project-item:nth-child(2) {
+  flex-direction: row-reverse;
+}
+
+.project-item:nth-child(4) {
+  flex-direction: row-reverse;
+}
+
+.project-item-image {
+  width: 300px;
+  height: 300px;
+  background-size: cover;
+}
+
+.project-item-image-1 {
+  background-image: url(./images/landing-page-startup.png);
+}
+
+.project-item-image-2 {
+  background-image: url(./images/app-provisão-tempo.png);
+}
+
+.project-item-image-3 {
+  background-image: url(./images/hotel-page.png);
+}
+
+.project-item-image-4 {
+  background-image: url(./images/program-protifolio.png);
+}
+
+.project-text {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 600px;
+}
+
+.project-text h2 {
+  font-size: 2.25rem;
+  font-weight: 500;
+}
+
+.project-text p {
+  opacity: 75%;
+  font-weight: 400;
+  line-height: 2rem;
 }
 
 /*-------------------------------------*/
