@@ -1,69 +1,159 @@
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    text-decoration: none;
-    font-family: Poppins;
-    color: #fff;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  font-family: Poppins;
+  color: #fff;
 }
-/* Nav Bar */
-.navbar-box{ 
-    width: 100%;
-    display: flex;
-    justify-content: flex-end;
-    background: rgba(0, 0, 0, 0.6);
-    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
-    padding: 15px 20px;
-    position: absolute;
 
+/*-------------------------------------*/
+/* Nav Bar */
+.navbar-box {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  background: rgba(0, 0, 0, 0.6);
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  padding: 15px 20px;
+  position: absolute;
 }
-.navbar-box > ul{
-        display: flex;
-        list-style: none;
-        justify-content: space-between;
+.navbar-box > ul {
+  display: flex;
+  list-style: none;
+  justify-content: space-between;
 }
-#last-li{
-    margin-right: 20px;
+#last-li {
+  margin-right: 20px;
 }
 .navbar-box > ul > li {
-            text-transform: uppercase;
-            margin-right: 40px;
-            letter-spacing: 0.1rem;
-            opacity: 50%;
-            transition: opacity 0.2s ease-in;
-        }
-
-.navbar-box > ul > li:hover {
-    opacity: 100%;
-    cursor: pointer;
+  text-transform: uppercase;
+  margin-right: 40px;
+  letter-spacing: 0.1rem;
+  opacity: 50%;
+  transition: opacity 0.2s ease-in;
 }
 
+.navbar-box > ul > li:hover {
+  opacity: 100%;
+  cursor: pointer;
+}
+
+/*-------------------------------------*/
 /* Show Case */
 
 .showcase-box {
-    height: 100vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    background-image: url(./images/hero.jpg);
-    background-size: cover;
-    background-position: center;
-    /* Overlay */
-    background-color: rgba(0, 0, 0, 0.6);
-    background-blend-mode: color;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-image: url(./images/hero.jpg);
+  background-size: cover;
+  background-position: center;
+  /* Overlay */
+  background-color: rgba(0, 0, 0, 0.6);
+  background-blend-mode: color;
 }
 
 .showcase-box > h1 {
-    font-weight: 600;
-    font-size: 4rem;
+  font-weight: 600;
+  font-size: 4rem;
 }
-.showcase-box > p{
-    color: #eee;
-    font-weight: 500;
-    font-size: 1.025rem;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-    padding: 0 8px 8px 8px;
-    border-bottom: 1px solid #fff;
+.showcase-box > p {
+  color: #eee;
+  font-weight: 500;
+  font-size: 1.025rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  padding: 0 8px 8px 8px;
+  border-bottom: 1px solid #fff;
+}
+
+/* About Me Section */
+.about-me-box {
+  display: flex;
+  padding: 10px 120px;
+  align-items: center;
+  margin-top: 50px;
+}
+.about-me-box > img {
+  margin-right: 50px;
+  width: 321px;
+  height: 321px;
+}
+
+.about-me-box p {
+  line-height: 2rem;
+  text-align: justify;
+}
+
+/*-------------------------------------*/
+/*Hability*/
+
+.skills-box {
+  margin-top: 98px;
+  padding: 10px 120px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.skill-item {
+  padding: 50px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  flex: 1 0 0;
+  border-radius: 20px;
+  background: #202020;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+}
+
+.skill-item img {
+  width: 100px;
+  height: 100px;
+}
+
+.skill-name {
+  text-align: justify;
+  font-weight: 500;
+  font-size: 1.25rem;
+}
+
+.skill-item p {
+  opacity: 75%;
+  text-align: center;
+  justify-content: center;
+  font-weight: 400;
+  line-height: 2rem;
+  width: 75%;
+}
+
+/*-------------------------------------*/
+/*Ultilities*/
+.section-container {
+  width: 100%;
+  background-color: #111;
+  padding: 120px 0;
+}
+.section-content {
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.section-title {
+  font-size: 3rem;
+  font-weight: 600;
+  letter-spacing: 0.45rem;
+  text-transform: uppercase;
+  padding: 0 8px 8px 8px;
+  border-bottom: 1.5px solid #fff;
+  text-align: center;
+  width: fit-content;
+  margin: auto;
 }

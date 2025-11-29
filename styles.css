@@ -7,6 +7,7 @@
   color: #fff;
 }
 
+/*-------------------------------------*/
 /* Nav Bar */
 .navbar-box {
   width: 100%;
@@ -41,6 +42,7 @@
   cursor: pointer;
 }
 
+/*-------------------------------------*/
 /* Show Case */
 .showcase-box {
   height: 100vh;
@@ -69,4 +71,94 @@
   text-transform: uppercase;
   padding: 0 8px 8px 8px;
   border-bottom: 1px solid #fff;
+}
+
+/* About Me Section */
+.about-me-box {
+  display: flex;
+  padding: 10px 120px;
+  align-items: center;
+  margin-top: 50px;
+}
+
+.about-me-box > img {
+  margin-right: 50px;
+  width: 321px;
+  height: 321px;
+}
+
+.about-me-box p {
+  line-height: 2rem;
+  text-align: justify;
+}
+
+/*-------------------------------------*/
+/*Hability*/
+.skills-box {
+  margin-top: 98px;
+  padding: 10px 120px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.skill-item {
+  padding: 50px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  flex: 1 0 0;
+  border-radius: 20px;
+  background: #202020;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+}
+
+.skill-item img {
+  width: 100px;
+  height: 100px;
+}
+
+.skill-name {
+  text-align: justify;
+  font-weight: 500;
+  font-size: 1.25rem;
+}
+
+.skill-item p {
+  opacity: 75%;
+  text-align: center;
+  justify-content: center;
+  font-weight: 400;
+  line-height: 2rem;
+  width: 75%;
+}
+
+/*-------------------------------------*/
+/*Ultilities*/
+.section-container {
+  width: 100%;
+  background-color: #111;
+  padding: 120px 0;
+}
+
+.section-content {
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.section-title {
+  font-size: 3rem;
+  font-weight: 600;
+  letter-spacing: 0.45rem;
+  text-transform: uppercase;
+  padding: 0 8px 8px 8px;
+  border-bottom: 1.5px solid #fff;
+  text-align: center;
+  width: -moz-fit-content;
+  width: fit-content;
+  margin: auto;
 }/*# sourceMappingURL=styles.css.map */
